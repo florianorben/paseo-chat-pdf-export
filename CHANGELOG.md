@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Updated the formula renderer KaTeX to a version without known vulnerabilities.
+
 ## 1.1.1
 
 - Fixed: the cursor could jump while typing. All text fields now use a native text buffer.
