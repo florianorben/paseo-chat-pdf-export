@@ -1,0 +1,57 @@
+{
+  "name": "chat-pdf-export",
+  "version": "1.1.1",
+  "description": "Exports a chat as PDF or Markdown, with live preview, syntax highlighting, Mermaid diagrams, formulas and timestamps.",
+  "keywords": [
+    "paseo",
+    "paseo-plugin"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "README.de.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/",
+    "assets/",
+    "npm-shrinkwrap.json"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "highlight.js": "^11.13.0",
+    "katex": "^0.16.47",
+    "lucide-react": "1.96.0",
+    "marked": "^18.4.2",
+    "mermaid": "^13.0.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native-web": "0.22.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.22.0",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^20.9.0",
+    "@types/react": "~19.2.0",
+    "react-native": "0.81.5",
+    "tsx": "4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/florianorben/paseo-chat-pdf-export.git"
+  }
+}
